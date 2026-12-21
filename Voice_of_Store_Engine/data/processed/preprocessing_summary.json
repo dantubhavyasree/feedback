@@ -1,0 +1,24 @@
+{
+  "total_feedback_rows": 39769,
+  "labelled_rows": 3000,
+  "train_rows": 2394,
+  "val_rows": 606,
+  "missing_store_id": 10999,
+  "missing_rating": 17212,
+  "text_clean_empty": 19,
+  "exact_dups_in_labelled": 86,
+  "near_dups_in_labelled": 86,
+  "label_policy_floor_violations": 0,
+  "tfidf_word_vocab": 10660,
+  "tfidf_char_vocab": 18152,
+  "abbreviations_defined": 32,
+  "issue_types": 33,
+  "severity_levels": [
+    "critical",
+    "high",
+    "low",
+    "medium"
+  ],
+  "pct_actionable_train": 58.6,
+  "pct_actionable_val": 61.7
+}

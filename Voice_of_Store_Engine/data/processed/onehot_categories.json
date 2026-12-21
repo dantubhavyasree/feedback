@@ -1,0 +1,26 @@
+{
+  "channel": [
+    "call_centre_ticket",
+    "in_app",
+    "online_review",
+    "staff_shift_note"
+  ],
+  "format": [
+    "Saffron Express",
+    "Saffron Hyper",
+    "Saffron Market"
+  ],
+  "region": [
+    "Central",
+    "East",
+    "North",
+    "South",
+    "West"
+  ],
+  "size_band": [
+    "express",
+    "small",
+    "medium",
+    "large"
+  ]
+}
