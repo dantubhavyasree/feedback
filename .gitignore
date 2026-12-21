@@ -1,0 +1,35 @@
+# ── Exclude the working project folder (processed data, models, notebooks) ──
+Voice_of_Store_Engine/
+
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# ── Jupyter checkpoints ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ── Large model files ─────────────────────────────────────────────────────
+*.pt
+*.bin
+*.onnx
+*.safetensors
+
+# ── Processed / generated data ────────────────────────────────────────────
+*.npz
+*.pkl
+
+# ── OS files ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Environment ───────────────────────────────────────────────────────────
+.env
+venv/
+.venv/
